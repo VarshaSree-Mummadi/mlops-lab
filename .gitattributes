@@ -1,0 +1,8 @@
+*.csv filter=lfs diff=lfs merge=lfs -text
+copy filter=lfs diff=lfs merge=lfs -text
+C:/mlops-lab/data/raw/datset.csv filter=lfs diff=lfs merge=lfs -text
+C:/mlops-lab/data/raw/dataset.csv filter=lfs diff=lfs merge=lfs -text
+C:/Users/ADMIN[[:space:]]1/mlops-lab filter=lfs diff=lfs merge=lfs -text
+C:/Users/ADMIN[[:space:]]1/mlops-lab/data/raw/datset.csv filter=lfs diff=lfs merge=lfs -text
+C:/Users/ADMIN filter=lfs diff=lfs merge=lfs -text
+1/mlops-lab/data/raw/datset.csv filter=lfs diff=lfs merge=lfs -text
